@@ -1,4 +1,4 @@
-FROM dart:stable AS build
+FROM dart:3.13 AS build
 
 # Setup Node.js
 RUN curl -fsSL https://deb.nodesource.com/setup_lts.x | bash
