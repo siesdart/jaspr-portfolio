@@ -1,0 +1,5 @@
+id: muse-workflows
+repo: siesdart/muse-workflows
+description: Muse 개인 에이전트에서 사용하는 워크플로우와 에이전트 스킬 모음
+role: Owner
+order: 3

@@ -1,5 +1,5 @@
 id: skills
 repo: siesdart/skills
-description: 개발 시 반복적으로 사용하는 자작 에이전트 스킬을 모아놓은 저장소
+description: 에이전트를 제어해 코드 퀄리티와 개발 생산성 향상을 위한 자작 에이전트 스킬 모음
 role: Owner
 order: 2
