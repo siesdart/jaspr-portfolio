@@ -29,7 +29,7 @@ jobs:
     uses: siesdart/muse-workflows/.github/workflows/notify-muse.yml@main
     with:
       status: ${{ needs.deploy.result }}
-      to: siesdart@muse.ai
+      to: ${{ vars.MUSE_MAIL }}
     secrets:
       MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
       MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
